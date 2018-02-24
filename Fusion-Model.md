@@ -8,8 +8,39 @@
 **Measurement Update**
 - Use new observations to correct our belief/estimate about the state predictions next state
 
+## Kalman Filter Equations
 
+**State Transition Function**
+Predicts object state
 
+x' = f(x) + v = Fx + Bu + v     
+
+Where,
+
+x' State Estimate
+
+F State Transition Matrix
+
+x state (e.g. position & velocity)
+
+B Control Matrix
+
+u Control Vector
+
+v State noise                                   
+
+**Measurement Function**
+Update State estimation w/ Measurement
+
+z = h(x') + w = Hx'+w
+
+Where,
+
+z Updated State
+
+H Measurement State Matrix
+
+w Measurement Noise
 
 ## Examples
 
@@ -35,8 +66,7 @@ Laser uses Kalman Filter
 
 Radar uses extended Kalman Filter
 
-### Example
-
+### Example of how the prediction and measurement update work in time
 Data Received      Action                    Distribution Mean(X), Covariance (P)
 
     k                                             Xk , Pk
@@ -46,7 +76,7 @@ Data Received      Action                    Distribution Mean(X), Covariance (P
                      MEASUREMENT UPDATE (R)     Xk+2 , Pk+2
     K + 3            L AND R MEASUREMENTS       Xk+3 , Pk+3
       
-
+### Example of how 
                                                 
 
 
