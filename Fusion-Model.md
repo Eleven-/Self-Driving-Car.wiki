@@ -56,7 +56,7 @@ Q Covariance Process Noise
 
 Where,
 
-z Updated State
+z Measurement
 
 H Measurement State Matrix
 
@@ -64,6 +64,81 @@ w Measurement Noise
 
 ***
 
+**Innovation of Measurement**
+- Corrects estimate with measurement
+
+        y = z - Hx'
+
+Where,
+
+y Corrected State
+
+z Measurement
+
+H Observation Model
+
+***
+
+**Innovation of Covariance**
+- Updates Covariance estimate
+
+      S = HP'H^T + R
+
+Where,
+
+S Updated Covariance
+
+H Observation Model
+
+R Covariance of Observation Noise
+
+
+***
+
+**Optimal Kalman Gain
+- Calculate Gain Function
+
+      K = P'(H^T)(S^-1)
+
+Where,
+
+K Optimal Kalman Gain
+
+H Observation Model
+
+S Corrected Covariance
+
+***
+**Measurement Correction**
+
+       x = x' + Ky
+
+Where,
+
+x Corrected State
+
+x' Estimated State
+
+K Kalman Optimal Gain
+
+y Innovation of Measurement
+
+***
+**Covariance Correction**
+
+     P = (I - KH)P'
+
+P Corrected Covariance
+
+I Identity Matrix
+
+K Kalman Optimal Gain
+
+H Observation Model
+
+P' Estimated Covariance
+
+***
 ## Examples
 
 ### Example Lidar & Radar Kalman Filter Flow Diagram
@@ -100,5 +175,6 @@ Data Received      Action                    Distribution Mean(X), Covariance (P
       
 ### Example of how 
                                                 
+
 
 
