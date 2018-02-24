@@ -10,10 +10,11 @@
 
 ## Kalman Filter Equations
 
+### Kalman Filter Prediction
 **State Transition Function**
-Predicts object state
+- Predicts object state
 
-x' = f(x) + v = Fx + Bu + v     
+      x' = f(x) + v = Fx + Bu + v     
 
 Where,
 
@@ -29,10 +30,29 @@ u Control Vector
 
 v State noise                                   
 
-**Measurement Function**
-Update State estimation w/ Measurement
+***
 
-z = h(x') + w = Hx'+w
+**Covariance Prediction**
+- Predicts covariance 
+
+       P' = FPF^T+Q
+
+Where,
+
+P' Estimated Covariance
+
+F State Transition Matrix
+
+Q Covariance Process Noise
+
+***
+
+### Kalman Filter Update
+
+**Measurement Function**
+- Update State estimation w/ Measurement
+
+      z = h(x') + w = Hx'+w
 
 Where,
 
@@ -41,6 +61,8 @@ z Updated State
 H Measurement State Matrix
 
 w Measurement Noise
+
+***
 
 ## Examples
 
