@@ -39,17 +39,12 @@ Radar uses extended Kalman Filter
 
 Data Received      Action                    Distribution Mean(X), Covariance (P)
 
-k     |                                        Xk , Pk
-
-k + 1 |           PREDICTION               Xk+1|k , Pk+1|k
-
-      |           MEASUREMENT UPDATE(L)      Xk+1 , Pk+1
-
-k + 2 |           PREDICTION             Xk+2|k+1 , Pk+1
-
-      |           MEASUREMENT UPDATE (R)     Xk+2 , Pk+2
-
-K + 3 |           L AND R MEASUREMENTS       Xk+3 , Pk+3
+    k                                             Xk , Pk
+    k + 1            PREDICTION               Xk+1|k , Pk+1|k
+                     MEASUREMENT UPDATE(L)      Xk+1 , Pk+1
+    k + 2            PREDICTION             Xk+2|k+1 , Pk+1
+                     MEASUREMENT UPDATE (R)     Xk+2 , Pk+2
+    K + 3            L AND R MEASUREMENTS       Xk+3 , Pk+3
       
 
                                                 
