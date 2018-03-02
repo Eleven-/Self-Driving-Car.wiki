@@ -143,25 +143,11 @@ P' Estimated Covariance
 
 ### Example Lidar & Radar Kalman Filter Flow Diagram
 
-    Lidar & Radar Data  -> First Measurement? -(yes)-> Initalize state & covariance matrice
-
-                                        |------(no)--> Predict
-
-                                                          |
-
-                                                   (laser or radar?)
-
-                                Setup Laser Matrices <----|----> Setup Radar Matrices
-
-                                       |                                |
-
-                                       |---------> State Update <-------|
-
-                                                   w/ new measurement
+![](https://github.com/Eleven-/Self-Driving-Car/blob/master/Images/Kalman%20Filter%20Flow%20Diagram.png)
 
 Laser uses Kalman Filter
 
-Radar uses extended Kalman Filter
+Radar uses Extended Kalman Filter
 
 ### Example of how the prediction and measurement update work in time
 Data Received      Action                    Distribution Mean(X), Covariance (P)
