@@ -150,14 +150,8 @@ Laser uses Kalman Filter
 Radar uses Extended Kalman Filter
 
 ### Example of how the prediction and measurement update work in time
-Data Received      Action                    Distribution Mean(X), Covariance (P)
 
-    k                                             Xk , Pk
-    k + 1            PREDICTION               Xk+1|k , Pk+1|k
-                     MEASUREMENT UPDATE(L)      Xk+1 , Pk+1
-    k + 2            PREDICTION             Xk+2|k+1 , Pk+2|k+1
-                     MEASUREMENT UPDATE (R)     Xk+2 , Pk+2
-    K + 3            L AND R MEASUREMENTS       Xk+3 , Pk+3
+![](https://github.com/Eleven-/Self-Driving-Car/blob/master/Images/Kalman%20Filter%20Time%20Flow%20Example.png)
       
 ### Example of how 
                                                 
